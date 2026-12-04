@@ -2,6 +2,9 @@
 
 
 # SemEval 2026 Task 7: Everyday Knowledge Across Diverse Languages and Cultures
+
+**Post-competition update: The data may be used for evaluation, fine-tuning, few-shot learning, and other purposes.**
+
 This is an extension of [Myung et al., 2024](https://github.com/nlee0212/BLEnD). **If you use our data, please cite:**
 ```
   @inproceedings{semeval2026task7,
@@ -19,7 +22,6 @@ This is an extension of [Myung et al., 2024](https://github.com/nlee0212/BLEnD).
 }
 ```
 **Preprint available at: https://arxiv.org/abs/2605.02601.**
-
 - ⚠️ **This is an evaluation-only task. Hence, BLEnD may **NOT** be used for fine-tuning or few-shot learning. However, any NLP system may be submitted and you are free to be as creative as you wish!**
 - ❗🌐 **Competition website:** [CodaBench](https://www.codabench.org/competitions/10281/)
 - 💡 **Discord channel:** [Join here](https://discord.com/invite/8x6XP97kmw) to ask questions and receive updates
